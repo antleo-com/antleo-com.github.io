@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landing Page</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+<style>
+  .navbar-custom {
+    background-color: #d3d3d3;
+  }
+
+  .navbar-custom .navbar-brand,
+  .navbar-custom .nav-link {
+    color: #7a4b24;
+  }
+
+  .navbar-custom .nav-link:hover,
+  .navbar-custom .nav-link:focus {
+    color: #4f3017;
+  }
+
+  .navbar-custom .navbar-toggler {
+    border-color: #7a4b24;
+  }
+
+  .navbar-custom .navbar-toggler-icon {
+    filter: invert(35%) sepia(24%) saturate(1000%) hue-rotate(350deg);
+  }
+
+  .intro-row {
+    background-color: #e6c9a8;
+    color: #666;
+  }
+
+  .footer-custom {
+    background-color: #7a4b24;
+    color: #d3d3d3;
+  }
+</style>
+
+</head>
+<body>
+
+  <div class="container-fluid px-0">
+    <!-- Row 1: Logo -->
+    <header class="row g-0 py-0 mt-0 mb-0">
+      <div class="col">
+        <a href="#" aria-label="Home">
+          <img
+            src="https://antleo.com/media/website/Antleo20_DualTone_TextIcon_500K_10dpi.png"
+            alt="Your company logo"
+            class="img-fluid"
+            style="max-height: 60px;"
+          >
+        </a>
+      </div>
+    </header>
+
+    <!-- Row 2: Responsive navigation -->
+    <nav class="row g-0 py-1 navbar navbar-expand-md navbar-custom rounded mt-0 mb-0"
+         aria-label="Main navigation">
+      <div class="container-fluid">
+        <a class="navbar-brand d-md-none" href="#">Menu</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+<!-- Row 2-mod: PErmanently collapsed navbar with integrated logo -->
+
+<nav class="navbar navbar-custom mb-0" aria-label="Main navigation">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#" aria-label="Home">
+      <img
+        src="https://antleo.com/media/website/Antleo20_DualTone_TextIcon_500K_10dpi.png"
+        alt="Your company logo"
+        style="max-height: 50px;"
+      >
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#mainNavigation"
+      aria-controls="mainNavigation"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavigation">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+    <!-- Row 3: Responsive hero image -->
+    <section class="container-fluid g-0 py-0 mt-0 mb-0">
+      <div class="col">
+        <img
+          src="https://antleo.com/media/posts/8/Bulb-16-by-9_2-bw.png"
+          alt="A welcoming landscape"
+          class="img-fluid w-100 rounded"
+        >
+      </div>
+    </section>
+
+    <!-- Row 4: Heading and body text -->
+    <main class="row g-0 py-4 mt-0 mb-0 intro-row" id="about">
+      <div class="col-lg-8 mx-auto text-center">
+        <h1>Welcome to Our Website</h1>
+        <p class="lead">
+          We help people find simple, effective solutions for their needs.
+        </p>
+        <p>
+          Use this section to introduce your business, product, or organization.
+          Add a few sentences about what you offer and what visitors can expect.
+        </p>
+      </div>
+    </main>
+
+    <!-- Row X and Row Y: For Test -->
+
+    <main class="row g-0 px-4 py-0 mt-0 mb-0 intro-row" id="about">
+      <div class="col-lg-8 mx-auto">
+        <h1>Welcome to Our Website</h1>
+        <p class="lead">
+          We help people find simple, effective solutions for their needs.
+        </p>
+        <p>
+          Use this section to introduce your business, product, or organization.
+          Add a few sentences about what you offer and what visitors can expect.
+        </p>
+      </div>
+    </main>
+
+
+<section class="row g-0 py-0">
+  <div class="col text-start">
+    <h2 class="mb-0">Second Section</h2>
+    <p class="mb-0">Left-aligned text for the second section.</p>
+  </div>
+</section>
+
+
+
+    <!-- Row 5: Footer -->
+    <footer class="row footer-custom g-0 py-4 mt-0 mb-0">
+      <div class="col text-center">
+        <small>&copy; 2026 Your Company. All rights reserved.</small>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
