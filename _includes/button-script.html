@@ -1,0 +1,19 @@
+<script>
+// For the scroll back to top button
+  const nav = document.getElementById("mainNav");
+  const backToTop = document.getElementById("backToTop");
+
+  function updateBackToTop() {
+    backToTop.style.display =
+      nav.getBoundingClientRect().bottom <= 0 ? "block" : "none";
+  }
+
+  window.addEventListener("scroll", updateBackToTop, { passive: true });
+  window.addEventListener("resize", updateBackToTop);
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  updateBackToTop();
+</script>

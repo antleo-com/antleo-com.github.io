@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Antleo Consulting</title>
+
+{% include bootstrap.html %}
+{% include bootstrap-icons.html %}
+{% include customstyles.html %}
+
+</head>
+<body>
+<div class="container-fluid px-0">
+
+ {% include nav.html %}
+
+   {{ content }}
+
+ {% include footer.html %}
+ {% include back-button.html %}
+ {% include bootstrapbundle.html %}
+ {% include button-script.html %}
+{% include statcounter.html %}
+
+</div>
+</body>
+</html>
