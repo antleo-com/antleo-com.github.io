@@ -14,7 +14,7 @@ When the creative itch never stops itching, despite the age of complexity - Publ
 #### [Aye Ai Indeed](./page/Aye-Ai-Indeed)
 *A short story on saying Aye to AI. - Published Apr 2026* 
 
-#### [Digging into Murky Business](./Digging_into_Murky_Business)
+#### [Digging into Murky Business](./page/Digging_into_Murky_Business)
 *How Private Investigators are Playing Substantial Roles in Business Fraud Investigations in India - A write-up on the plight of "NRI brides", written for a now defunct, online detective agency platform, Sherlock Zone*
 
 #### [A Bee-Line to Your Door](./page/A-Bee-Line-to-Your-Door) 
